@@ -75,7 +75,7 @@ func TestCLIRun(t *testing.T) {
 	}
 }
 
-func ExampleCLI_Get() {
+func ExampleCLI_get() {
 	cli := New("example", "dev", new(ExampleHelper))
 
 	_, _ = cli.Run([]string{"get", "app.terraform.io"})
@@ -84,7 +84,7 @@ func ExampleCLI_Get() {
 	// {"token":"secret"}
 }
 
-func ExampleCLI_Store() {
+func ExampleCLI_store() {
 	cli := New("example", "dev", new(ExampleHelper))
 
 	cli.Stdin = strings.NewReader(`{"token":"secret"}`)
@@ -93,7 +93,7 @@ func ExampleCLI_Store() {
 	// Storing credentials for app.terraform.io: {"token":"secret"}
 }
 
-func ExampleCLI_Forget() {
+func ExampleCLI_forget() {
 	cli := New("example", "dev", new(ExampleHelper))
 
 	_, _ = cli.Run([]string{"forget", "app.terraform.io"})
